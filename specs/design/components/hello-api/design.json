@@ -1,0 +1,12 @@
+{
+  "name": "hello-api",
+  "type": "service",
+  "version": "0.1.0",
+  "language": "Go",
+  "buildpack": "docker",
+  "appPath": "hello-api",
+  "entrypoint": "deployment/service",
+  "exposure": "internet",
+  "dependencies": [],
+  "description": "Stateless Go HTTP service exposing GET /hello (public greeting endpoint) and GET /health (liveness/readiness). Listens on port 9090 with no authentication and no persistence — it does not own a database, call any other component, or integrate with external systems."
+}
